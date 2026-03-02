@@ -1,0 +1,10 @@
+model:
+  architecture: hybrid_fusion
+  cnn_backbone: efficientnetv2_s
+  cnn_feature_dim: 1280
+  transformer_backbone: swin_v2_s
+  transformer_feature_dim: 768
+  fusion_dim: 512
+  num_classes: 7
+  dropout: 0.3
+  pretrained: true

@@ -1,0 +1,65 @@
+data:
+  dataset: ham10000
+  data_dir: ./data
+  image_size: 224
+  batch_size: 32
+  num_workers: 4
+  train_split: 0.6
+  val_split: 0.2
+  test_split: 0.2
+  pin_memory: true
+
+model:
+  architecture: hybrid_fusion
+  cnn_backbone: efficientnetv2_s
+  transformer_backbone: swin_v2_s
+  fusion_dim: 512
+  num_classes: 7
+  dropout: 0.3
+  pretrained: true
+
+training:
+  max_epochs: 30
+  optimizer: adamw
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  scheduler: cosine_warmup
+  warmup_epochs: 5
+  focal_loss_gamma: 2.0
+  label_smoothing: 0.1
+  mixed_precision: true
+  gradient_clip: 1.0
+  early_stopping_patience: 7
+  seed: 42
+
+augmentation:
+  use_mixup: true
+  mixup_alpha: 0.2
+  use_cutmix: true
+  cutmix_alpha: 1.0
+  hair_removal: true
+  color_normalization: true
+
+logging:
+  project_name: skin-cancer-classifier
+  use_wandb: false
+  log_every_n_steps: 10
+  save_top_k: 3
+
+class_names:
+  - MEL
+  - NV
+  - BCC
+  - AKIEC
+  - BKL
+  - DF
+  - VASC
+
+class_full_names:
+  - Melanoma
+  - Melanocytic Nevi
+  - Basal Cell Carcinoma
+  - Actinic Keratoses
+  - Benign Keratosis-like Lesion
+  - Dermatofibroma
+  - Vascular Lesions

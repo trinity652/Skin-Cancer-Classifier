@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+datasets/
+*.h5
+*.hdf5
+
+# Model checkpoints
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# Logs
+logs/
+wandb/
+lightning_logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials
+.kaggle/
+kaggle.json
+*.env
