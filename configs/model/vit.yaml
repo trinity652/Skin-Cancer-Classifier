@@ -1,0 +1,10 @@
+model:
+  architecture: single_backbone
+  transformer_backbone: vit_base_patch16
+  feature_dim: 768
+  num_classes: 7
+  dropout: 0.3
+  pretrained: true
+
+data:
+  image_size: 384

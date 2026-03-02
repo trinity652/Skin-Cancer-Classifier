@@ -1,0 +1,7 @@
+model:
+  architecture: single_backbone
+  cnn_backbone: convnextv2_base
+  feature_dim: 1024
+  num_classes: 7
+  dropout: 0.3
+  pretrained: true

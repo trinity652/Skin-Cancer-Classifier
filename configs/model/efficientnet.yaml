@@ -1,0 +1,7 @@
+model:
+  architecture: single_backbone
+  cnn_backbone: efficientnetv2_s
+  feature_dim: 1280
+  num_classes: 7
+  dropout: 0.3
+  pretrained: true
